@@ -1,0 +1,53 @@
+----------------------------------------
+Main Emulator Experiment Run Log
+----------------------------------------
+
+Date:19/03/2026
+Start Time: 15:49
+AVD Name: Forensic_SD_Experiment_API36
+Android Version: API 36.1
+Expanded Storage: 4096 MB
+Dataset Size: 150 JPEG images
+Dataset Location: ~/android_ai_recovery/dataset/final_150
+Manifest File: ~/android_ai_recovery/dataset/manifest/final_150_manifest.csv
+
+Notes:
+Fresh emulator verified prior to dataset injection.
+sdcard.img confirmed present in AVD directory.
+ADB connection and /sdcard/Download path verified before experiment.
+
+
+Dataset injected successfully into /sdcard/Download/TestSet
+ADB push completed: 150 files pushed, 0 skipped
+ADB verification count: 150 files
+
+
+
+Controlled fragmentation cycle completed
+Dummy file created locally: emulator_sd_experiment/temp/dummy_fragment.bin
+Dummy file pushed to /sdcard/Download/
+Dummy file verified on emulator storage (~1.4G visible size)
+Dummy file deleted from /sdcard/Download/
+Post-deletion verification: TestSet remained present
+
+
+Dataset deleted via Android Files app from /sdcard/Download/TestSet
+Emulator terminated immediately after deletion using: adb emu kill
+No further user interaction performed after deletion
+
+Forensic image acquired from:
+~/.android/avd/Forensic_SD_Experiment_API36.avd/sdcard.img
+
+Copied to:
+emulator_sd_experiment/forensic_images/sdcard.img
+
+Image size: ~4.0G
+
+SHA256:
+8156cfa3b8da7a8c8d96a20538b8af94450299191eea31470c306b572b03fb77
+
+Control run completed (deletion only, no fragmentation)
+Dataset deleted via Android Files app
+Emulator terminated immediately after deletion using: adb emu kill
+Fresh sdcard.img copied for control-run analysis
+SHA256 recorded in: emulator_sd_experiment/logs/sdcard_sha256_control_run.txt

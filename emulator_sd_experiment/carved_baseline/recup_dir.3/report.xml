@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfxml xmloutputversion='1.0'>
+  <metadata 
+  xmlns='http://www.forensicswiki.org/wiki/Category:Digital_Forensics_XML' 
+  xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' 
+  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+    <dc:type>Carve Report</dc:type>
+  </metadata>
+  <creator>
+    <package>PhotoRec</package>
+    <version>7.2</version>
+    <build_environment>
+      <compiler>GCC 4.2</compiler>
+      <library name='libext2fs' version='none'/>
+      <library name='libewf' version='none'/>
+      <library name='libjpeg' version='none'/>
+      <library name='libntfs' version='none'/>
+      <library name='zlib' version='1.2.12'/>
+    </build_environment>
+    <execution_environment>
+      <os_sysname>Darwin</os_sysname>
+      <os_release>23.1.0</os_release>
+      <os_version>Darwin Kernel Version 23.1.0: Mon Oct  9 21:28:12 PDT 2023; root:xnu-10002.41.9~6/RELEASE_ARM64_T8103</os_version>
+      <host>Muhammads-MacBook-Air-96.local</host>
+      <arch>arm64</arch>
+      <uid>501</uid>
+      <start_time>2026-03-20T04:02:15+0000</start_time>
+    </execution_environment>
+  </creator>
+  <source>
+    <image_filename>emulator_sd_experiment/forensic_images/sdcard_control_run.img</image_filename>
+    <sectorsize>512</sectorsize>
+    <image_size>4294967296</image_size>
+    <volume>
+      <byte_runs>
+        <byte_run offset='0' img_offset='0' len='4294967296'/>
+      </byte_runs>
+      <block_size>2048</block_size>
+    </volume>
+  </source>
+  <configuration>
+  </configuration>
+</dfxml>

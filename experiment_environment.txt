@@ -1,0 +1,66 @@
+Date
+
+macOS version
+
+MacBook model
+
+RAM
+
+Python version (python --version)
+
+Conda version (conda --version)
+
+(We’ll add SwinIR & PhotoRec versions later)
+
+
+Checkpoint confirmed:
+AVD created successfully at ~/.android/avd/Forensic_SD_Experiment_API36.avd
+Separate SD-card image present: sdcard.img
+Expanded storage configured: 4096 MB 
+
+
+
+
+
+Controlled Dataset Generation Completed
+
+
+Date: [19/03/2026]
+
+- 50 gradient JPEG images generated programmatically
+- 50 geometric/edge-heavy JPEG images generated programmatically
+- Resolution: 1024x1024
+- JPEG quality: 90
+- Output location: ~/android_ai_recovery/dataset/final_150
+- Script used: scripts/generate_controlled_images.py
+
+Notes:
+Images generated using Python (Pillow library).
+No manual post-processing applied.
+
+
+
+----------------------------------------
+Dataset Manifest Created
+----------------------------------------
+
+Date: [19/03/2026]
+
+- Manifest file: ~/android_ai_recovery/dataset/manifest/final_150_manifest.csv
+- Total dataset files recorded: 150
+- Fields: filename, category, width, height, file_size_bytes, sha256
+- Hashing algorithm: SHA256
+- Manifest generated automatically using: scripts/create_manifest.py
+
+
+----------------------------------------
+Reference Samples Selected
+----------------------------------------
+
+Date: [19/03/2026]
+
+- Reference sample count: 12
+- Composition: 4 gradient, 4 shape, 4 real
+- Selection method: Python random sampling
+- Random seed: 42
+- Output location: ~/android_ai_recovery/dataset/reference_samples
